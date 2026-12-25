@@ -1,0 +1,7 @@
+.env
+server.log
+jobs/
+refs/
+index/
+__pycache__/
+*.zip

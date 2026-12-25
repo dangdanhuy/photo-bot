@@ -1,0 +1,15 @@
+[Unit]
+Description=photo-bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/photo-bot
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 server.py
+StandardOutput=append:%h/photo-bot/server.log
+StandardError=append:%h/photo-bot/server.log
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

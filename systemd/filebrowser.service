@@ -1,0 +1,12 @@
+[Unit]
+Description=File Browser cho photo-bot/refs
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/filebrowser -d %h/.config/filebrowser/db
+UMask=0077
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
