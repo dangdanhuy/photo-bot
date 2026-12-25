@@ -1,6 +1,6 @@
 # photo-bot
 
-Gửi ảnh câu hỏi từ iPhone, Claude đọc và trả lời vào Telegram (đọc tốt trên Apple Watch).
+Gửi ảnh câu hỏi từ iPhone, Claude đọc và trả lời vào Telegram.
 
 ```
 iPhone Shortcut ── zip ảnh ──► server.py ──► claude -p ──► Telegram
